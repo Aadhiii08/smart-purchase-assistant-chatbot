@@ -1,0 +1,1 @@
+Run backend with node server.js and open frontend/index.html

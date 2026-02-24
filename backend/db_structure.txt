@@ -1,0 +1,40 @@
+
+--- products ---
+id (int)
+name (varchar(255))
+brand (varchar(100))
+category (varchar(50))
+description (text)
+base_price (decimal(10,2))
+image_url (varchar(500))
+rating (decimal(2,1))
+bestseller (tinyint(1))
+is_active (tinyint(1))
+created_at (timestamp)
+product_type (varchar(50))
+amazon_url (varchar(500))
+
+--- product_details ---
+id (int)
+product_id (int)
+model_name (varchar(100))
+screen_size (varchar(50))
+cpu_model (varchar(100))
+ram_size (varchar(50))
+storage (varchar(50))
+operating_system (varchar(50))
+graphics_card (varchar(100))
+special_feature (text)
+about_item (text)
+
+--- product_variants ---
+id (int)
+product_id (int)
+color (varchar(30))
+mrp (decimal(10,2))
+offer_price (decimal(10,2))
+emi_start (decimal(10,2))
+stock (int)
+
+--- product_images ---
+Error: Table 'chatbot_db.product_images' doesn't exist

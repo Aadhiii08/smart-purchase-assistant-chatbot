@@ -1,0 +1,4 @@
+
+CREATE DATABASE chatbot_db;
+USE chatbot_db;
+CREATE TABLE products(id INT AUTO_INCREMENT PRIMARY KEY,name VARCHAR(255),price DECIMAL(10,2));
